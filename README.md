@@ -18,9 +18,11 @@
 
 *В качестве ответа пришлите снимки экрана с поэтапным выполнением задания.*
 
-![Рисунок 1.](https://github.com/ddponomarev/12_02/blob/main/img/s1.png)
+![Рисунок 1.](https://github.com/ddponomarev/12_02/blob/main/img/s2.png)
 
-![Рисунок 2.](https://github.com/ddponomarev/12_02/blob/main/img/s2.png)
+![Рисунок 2.](https://github.com/ddponomarev/12_02/blob/main/img/s3.png)
+
+![Рисунок 2.](https://github.com/ddponomarev/12_02/blob/main/img/s4.png)
 
 ### Задание 3 *
 
