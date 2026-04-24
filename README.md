@@ -23,7 +23,6 @@
 ![Рисунок 2.](https://github.com/ddponomarev/12_02/blob/main/img/s3.png)
 
 ![Рисунок 2.](https://github.com/ddponomarev/12_02/blob/main/img/s4.png)
-
 ### Задание 3 *
 
 1. Установите **apparmor**.
@@ -32,6 +31,8 @@
 
 *В качестве ответа пришлите снимки экрана с поэтапным выполнением задания.*
 
-![Рисунок 1.](https://github.com/ddponomarev/12_02/blob/main/img/s1.png)
+![Рисунок 1.](https://github.com/ddponomarev/12_02/blob/main/img/s5.png)
 
-![Рисунок 2.](https://github.com/ddponomarev/12_02/blob/main/img/s2.png)
+![Рисунок 2.](https://github.com/ddponomarev/12_02/blob/main/img/s6.png)
+
+![Рисунок 3.](https://github.com/ddponomarev/12_02/blob/main/img/s7.png)
