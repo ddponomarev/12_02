@@ -10,8 +10,6 @@
 
 ![Рисунок 1.](https://github.com/ddponomarev/12_02/blob/main/img/s1.png)
 
-![Рисунок 2.](https://github.com/ddponomarev/12_02/blob/main/img/s2.png)
-
 ### Задание 2
 
 1. Установите поддержку **LUKS**.
